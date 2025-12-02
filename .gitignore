@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------
+# 1. Node / Express (Backend)
+# ---------------------------------------------------------------
+backend/node_modules/
+backend/dist/
+backend/build/
+backend/npm-debug.log*
+backend/yarn-error.log*
+backend/.eslintcache
+
+# ---------------------------------------------------------------
+# 2. Secrets & Environment Variables
+# ---------------------------------------------------------------
+.env
+.env.local
+.env.development
+.env.production
+
+# ---------------------------------------------------------------
+# 3. React Client (Frontend)
+# ---------------------------------------------------------------
+client/node_modules/
+client/build/
+client/dist/
+
+# ---------------------------------------------------------------
+# 4. OS & Editor Files
+# ---------------------------------------------------------------
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# VS Code / IDEs
+.vscode/
+.idea/
+*.sublime-workspace
